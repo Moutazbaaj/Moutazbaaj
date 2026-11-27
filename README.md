@@ -60,6 +60,24 @@ I build practical, polished mobile experiences—from accessibility tools and fi
   </tr>
 </table>
 
+## Embedded projects
+
+<table>
+  <tr>
+    <td width="116" valign="top">
+      <a href="https://github.com/Moutazbaaj/Pocket-Play">
+        <img src="https://raw.githubusercontent.com/Moutazbaaj/Pocket-Play/v1.0.0/docs/images/prototype/front.jpg" width="96" alt="Pocket Play handheld prototype" />
+      </a>
+    </td>
+    <td valign="top">
+      <h3>Pocket Play</h3>
+      <p>An open-source DIY handheld I built around the ESP32-S3. It runs retro games, plays music, and lets you install your own Lua games and utilities from microSD.</p>
+      <a href="https://github.com/Moutazbaaj/Pocket-Play"><img src="https://img.shields.io/badge/View%20on-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="View Pocket Play on GitHub" /></a>
+      <a href="https://github.com/Moutazbaaj/Pocket-Play/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Source%20release-v1.0.0-0D96F6?style=flat-square" alt="Download the Pocket Play v1.0.0 source release" /></a>
+    </td>
+  </tr>
+</table>
+
 ## Let's connect
 
 If you'd like to collaborate on a mobile product, discuss an idea, or simply say hello, feel free to reach out.
